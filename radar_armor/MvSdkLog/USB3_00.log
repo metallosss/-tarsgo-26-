@@ -1,0 +1,629 @@
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(Manager.cpp-L0097)     Description:Current dynamic library path[/home/aaa/RM/JLU_VISION_JT_qys/install/hik_camera/lib/libMvUsb3vTL.so]     Solution:
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(Manager.cpp-L0100)     Description:U3V_Version: 3.2.1.0     Solution:
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(Manager.cpp-L0101)     Description:U3V_Description: BaseLine Build 20211203     Solution:
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0419)     Description:device speed: [0x4]     Solution:
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(Manager.cpp-L0368)     Description:[IsSupportEvent]     Solution:
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(EventProcess.cpp-L0706)     Description:U3V EventSendThread Start     Solution:
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(EventProcess.cpp-L0280)     Description:U3V EventRecvThread Start     Solution:
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1003)     Description:U3V RecvThread Start     Solution:
+Info    2025-12-18 14:52:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L1275)     Description:AcquisitionStart Execute Success     Solution:
+Error   2025-12-18 14:52:56  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:52:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:52:58  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:52:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:02  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:10  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:11  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:12  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:13  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:14  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:15  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:16  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:17  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:18  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:19  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:20  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:21  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:22  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:23  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:24  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:25  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:26  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:27  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:30  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:31  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:32  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:33  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:34  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:35  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:38  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:53:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1118)     Description:[ReadAsync] Async time out error,i = [1]     Solution:
+Warning 2025-12-18 14:53:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Warning 2025-12-18 14:53:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Warning 2025-12-18 14:53:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:53:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0602)     Description:[libusb_bulk_transfer] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:53:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1118)     Description:[ReadAsync] Async time out error,i = [1]     Solution:
+Warning 2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Warning 2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Info    2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L1315)     Description:AcquisitionStop Execute Success     Solution:
+Error   2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[22], Halt Total Count[1]     Solution:
+Warning 2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Info    2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1192)     Description:RecvThread process exit     Solution:
+Info    2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0530)     Description:getfcnt [7408], getfcntsucceed[7408], totalRecv[7409]     Solution:
+Info    2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1003)     Description:U3V RecvThread Start     Solution:
+Info    2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L1275)     Description:AcquisitionStart Execute Success     Solution:
+Error   2025-12-18 14:53:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:43  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:44  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:47  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:48  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:49  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:50  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:52  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:53  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:54  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:56  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:58  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:53:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:54:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1118)     Description:[ReadAsync] Async time out error,i = [1]     Solution:
+Warning 2025-12-18 14:54:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:54:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0602)     Description:[libusb_bulk_transfer] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0602)     Description:[libusb_bulk_transfer] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0416)     Description:ReadMemUnit error:nLen[-7] < nPreMinRecvLen[16]     Solution:
+Error   2025-12-18 14:54:02  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:02  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:02  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0602)     Description:[libusb_bulk_transfer] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0602)     Description:[libusb_bulk_transfer] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0416)     Description:ReadMemUnit error:nLen[-7] < nPreMinRecvLen[16]     Solution:
+Error   2025-12-18 14:54:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0571)     Description:[WriteMemUnit]: nLen[-7] != nSendLen[24]     Solution:
+Error   2025-12-18 14:54:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0571)     Description:[WriteMemUnit]: nLen[-7] != nSendLen[24]     Solution:
+Error   2025-12-18 14:54:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0571)     Description:[WriteMemUnit]: nLen[-7] != nSendLen[24]     Solution:
+Error   2025-12-18 14:54:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0571)     Description:[WriteMemUnit]: nLen[-7] != nSendLen[24]     Solution:
+Error   2025-12-18 14:54:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Info    2025-12-18 14:54:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L1315)     Description:AcquisitionStop Execute Success     Solution:
+Error   2025-12-18 14:54:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0571)     Description:[WriteMemUnit]: nLen[-7] != nSendLen[24]     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0742)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0571)     Description:[WriteMemUnit]: nLen[-7] != nSendLen[24]     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L1340)     Description:Set SI 0 Fail     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[1]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[2]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[3]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[4]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[5]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[6]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Info    2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1192)     Description:RecvThread process exit     Solution:
+Info    2025-12-18 14:54:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0530)     Description:getfcnt [2752], getfcntsucceed[2752], totalRecv[2752]     Solution:
+Error   2025-12-18 14:54:10  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:10  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:10  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:11  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:11  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:11  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:12  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:12  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:12  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:13  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:13  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:13  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:14  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:14  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:14  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:15  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:15  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:15  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:16  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:16  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:16  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:17  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:17  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:17  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:18  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:18  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:18  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:19  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:19  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:19  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:20  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:20  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:20  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:21  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:21  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:21  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:22  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:22  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:22  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:23  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:23  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:23  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:24  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:24  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:24  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:25  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:25  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:25  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:26  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:26  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:26  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:27  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:27  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:27  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:30  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:30  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:30  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:31  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:31  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:31  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:32  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:32  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:32  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:33  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:33  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:33  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:34  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:34  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:34  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:35  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:35  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:35  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:38  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:38  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:38  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:43  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:43  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:43  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:44  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:44  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:44  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:47  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:47  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:47  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:48  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:48  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:48  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:49  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:49  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:49  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:50  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:50  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:50  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:52  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:52  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:52  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:53  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:53  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:53  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:54  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:54  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:54  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:56  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:56  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:56  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:58  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:58  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:58  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:54:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:54:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:54:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:02  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:02  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:02  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:10  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:10  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:10  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:11  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:11  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:11  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:12  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:12  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:12  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:13  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:13  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:13  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:14  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:14  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:14  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:15  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:15  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:15  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:16  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:16  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:16  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:17  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:17  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:17  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:18  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:18  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:18  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:19  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:19  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:19  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:20  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:20  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:20  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Error   2025-12-18 14:55:21  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:55:21  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0635)     Description:[usb_bulk_write] errcode[-7], LIBUSB_ERROR_TIMEOUT     Solution:
+Error   2025-12-18 14:55:21  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L0391)     Description:ReadMemUnit error:Len[-7] != SendLen[28]     Solution:
+Info    2025-12-18 14:55:22  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(EventProcess.cpp-L0708)     Description:U3V EventSendThread End     Solution:
+Error   2025-12-18 14:55:22  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Info    2025-12-18 14:55:22  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(EventProcess.cpp-L0282)     Description:U3V EventRecvThread End     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(Manager.cpp-L0097)     Description:Current dynamic library path[/home/aaa/RM/JLU_VISION_JT_qys/install/hik_camera/lib/libMvUsb3vTL.so]     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(Manager.cpp-L0100)     Description:U3V_Version: 3.2.1.0     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(Manager.cpp-L0101)     Description:U3V_Description: BaseLine Build 20211203     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0419)     Description:device speed: [0x4]     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(Manager.cpp-L0368)     Description:[IsSupportEvent]     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(EventProcess.cpp-L0706)     Description:U3V EventSendThread Start     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(EventProcess.cpp-L0280)     Description:U3V EventRecvThread Start     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1003)     Description:U3V RecvThread Start     Solution:
+Info    2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L1275)     Description:AcquisitionStart Execute Success     Solution:
+Warning 2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:51  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[0], CurFrameNum[2]     Solution:
+Error   2025-12-18 14:57:52  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:57:53  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:57:54  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:57:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[573], CurFrameNum[575]     Solution:
+Warning 2025-12-18 14:57:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[575], CurFrameNum[577]     Solution:
+Warning 2025-12-18 14:57:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[577], CurFrameNum[579]     Solution:
+Error   2025-12-18 14:57:55  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:57:56  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[936], CurFrameNum[938]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[939], CurFrameNum[941]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[941], CurFrameNum[943]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[944], CurFrameNum[946]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[949], CurFrameNum[951]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[954], CurFrameNum[956]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[967], CurFrameNum[969]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[970], CurFrameNum[972]     Solution:
+Error   2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[972], CurFrameNum[974]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[974], CurFrameNum[976]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[976], CurFrameNum[978]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[978], CurFrameNum[980]     Solution:
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:57  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[981], CurFrameNum[983]     Solution:
+Error   2025-12-18 14:57:58  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:57:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[1235], CurFrameNum[1237]     Solution:
+Warning 2025-12-18 14:57:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[1237], CurFrameNum[1239]     Solution:
+Warning 2025-12-18 14:57:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:57:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[1240], CurFrameNum[1242]     Solution:
+Error   2025-12-18 14:57:59  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:00  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:01  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:02  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:03  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:04  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:05  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:06  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:07  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:08  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:09  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:10  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:11  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:12  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:13  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:14  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:15  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:16  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:17  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:18  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:19  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:20  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:21  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:22  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:23  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:24  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:25  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:25  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[5535], CurFrameNum[5537]     Solution:
+Error   2025-12-18 14:58:25  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:26  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:27  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6018], CurFrameNum[6020]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6024], CurFrameNum[6026]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6026], CurFrameNum[6028]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6028], CurFrameNum[6030]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6030], CurFrameNum[6032]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6032], CurFrameNum[6034]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6034], CurFrameNum[6036]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6039], CurFrameNum[6041]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6043], CurFrameNum[6045]     Solution:
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6046], CurFrameNum[6048]     Solution:
+Error   2025-12-18 14:58:28  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6247], CurFrameNum[6249]     Solution:
+Warning 2025-12-18 14:58:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6249], CurFrameNum[6251]     Solution:
+Warning 2025-12-18 14:58:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[6253], CurFrameNum[6255]     Solution:
+Error   2025-12-18 14:58:29  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:30  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:31  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:32  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:33  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:34  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:35  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7358], CurFrameNum[7360]     Solution:
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7360], CurFrameNum[7362]     Solution:
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7362], CurFrameNum[7364]     Solution:
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7364], CurFrameNum[7366]     Solution:
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7366], CurFrameNum[7368]     Solution:
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7370], CurFrameNum[7372]     Solution:
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7374], CurFrameNum[7376]     Solution:
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7381], CurFrameNum[7383]     Solution:
+Error   2025-12-18 14:58:36  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7557], CurFrameNum[7559]     Solution:
+Warning 2025-12-18 14:58:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7559], CurFrameNum[7561]     Solution:
+Error   2025-12-18 14:58:37  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:38  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7846], CurFrameNum[7848]     Solution:
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7850], CurFrameNum[7852]     Solution:
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7855], CurFrameNum[7857]     Solution:
+Error   2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7919], CurFrameNum[7921]     Solution:
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7928], CurFrameNum[7930]     Solution:
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:39  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[7930], CurFrameNum[7932]     Solution:
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8007], CurFrameNum[8009]     Solution:
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8009], CurFrameNum[8011]     Solution:
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8011], CurFrameNum[8013]     Solution:
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8013], CurFrameNum[8015]     Solution:
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8015], CurFrameNum[8017]     Solution:
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8018], CurFrameNum[8020]     Solution:
+Error   2025-12-18 14:58:40  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:41  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:42  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:43  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:44  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8844], CurFrameNum[8846]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8852], CurFrameNum[8854]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8854], CurFrameNum[8856]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8856], CurFrameNum[8858]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8876], CurFrameNum[8878]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8886], CurFrameNum[8888]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8888], CurFrameNum[8890]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8890], CurFrameNum[8892]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8892], CurFrameNum[8894]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8894], CurFrameNum[8896]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8896], CurFrameNum[8898]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8898], CurFrameNum[8900]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8900], CurFrameNum[8902]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8902], CurFrameNum[8904]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8904], CurFrameNum[8906]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8906], CurFrameNum[8908]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8908], CurFrameNum[8910]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Error   2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8910], CurFrameNum[8912]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8912], CurFrameNum[8914]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8914], CurFrameNum[8916]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8916], CurFrameNum[8918]     Solution:
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1426)     Description:Delete one DataNode     Solution:Please confirm that there is a blocking operation when you grab frame
+Warning 2025-12-18 14:58:45  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0844)     Description:[GetOneFrame] PreFrameNum[8918], CurFrameNum[8920]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Info    2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DeviceControl.cpp-L1315)     Description:AcquisitionStop Execute Success     Solution:
+Error   2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[1]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[2]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[3]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Error   2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1065)     Description:[ReadAsync] error code is:[3],i = [0], errno[11], Halt Total Count[4]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1101)     Description:[ReadAsync] Async Canceled error,i = [0]     Solution:
+Warning 2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1144)     Description:Get an abnormal image !£¬ nRet = 0x8000000b
+     Solution:
+Info    2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L1192)     Description:RecvThread process exit     Solution:
+Info    2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(StreamProcess.cpp-L0530)     Description:getfcnt [8988], getfcntsucceed[8988], totalRecv[9066]     Solution:
+Error   2025-12-18 14:58:46  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Error   2025-12-18 14:58:47  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(DriverLayer.cpp-L0785)     Description:timesOut, num_iso_packets: ff     Solution:
+Info    2025-12-18 14:58:47  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(EventProcess.cpp-L0282)     Description:U3V EventRecvThread End     Solution:
+Info    2025-12-18 14:58:47  DevID:MV-CS016-10UC(DA8657843)  Source-Line:libMvUsb3vTL.so(EventProcess.cpp-L0708)     Description:U3V EventSendThread End     Solution:

@@ -1,0 +1,30 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/tars-go/Documents/JLU_VISION_qys/install/rm_serial_driver/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/install/power_rune/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/install/armor_detector/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/install/global_interface/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/install/armor_tracker/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/install/auto_aim_interfaces/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/src/rm_vision/rm_auto_aim/armor_detector/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/src/rm_vision/rm_auto_aim/armor_tracker/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/src/rm_vision/rm_power_rune/include/**",
+        "/home/tars-go/Documents/JLU_VISION_qys/src/rm_vision/rm_serial_driver/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
